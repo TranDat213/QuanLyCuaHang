@@ -1,0 +1,74 @@
+D:\đồ án tin học\QuanLyDonDatHangOnline\bin\Debug\QuanLyDonDatHangOnline.exe
+D:\đồ án tin học\QuanLyDonDatHangOnline\bin\Debug\QuanLyDonDatHangOnline.exe.config
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.csproj.AssemblyReference.cache
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.FormDangNhap.resources
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.FormKho.resources
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.Màn_Hình_Chính.resources
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.Properties.Resources.resources
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.csproj.GenerateResource.cache
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.csproj.CoreCompileInputs.cache
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.exe
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.pdb
+D:\đồ án tin học\QuanLyDonDatHangOnline\bin\Debug\QuanLyDonDatHangOnline.pdb
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.formChiTietHoaDon.resources
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.QHangHoa.resources
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.QuanLyLoaiHang.resources
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.fQHoaDon.resources
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.XemHoaDon.resources
+D:\đồ án tin học\QuanLyDonDatHangOnline\obj\Debug\QuanLyDonDatHangOnline.fQLNhanVien.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\bin\Debug\QuanLyDonDatHangOnline.exe.config
+D:\đồ án tin học\Quản Lý Cửa Hàng\bin\Debug\QuanLyDonDatHangOnline.exe
+D:\đồ án tin học\Quản Lý Cửa Hàng\bin\Debug\QuanLyDonDatHangOnline.pdb
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.csproj.AssemblyReference.cache
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.formChiTietHoaDon.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.FormDangNhap.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.FormKho.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.fQHoaDon.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.fQLNhanVien.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.Màn_Hình_Chính.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.Properties.Resources.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.QHangHoa.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.QuanLyLoaiHang.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.XemHoaDon.resources
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.csproj.GenerateResource.cache
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.csproj.CoreCompileInputs.cache
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.exe
+D:\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.pdb
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\bin\Debug\QuanLyDonDatHangOnline.exe.config
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\bin\Debug\QuanLyDonDatHangOnline.exe
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\bin\Debug\QuanLyDonDatHangOnline.pdb
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.csproj.AssemblyReference.cache
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.formChiTietHoaDon.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.FormDangNhap.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.FormKho.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.fQHoaDon.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.fQLNhanVien.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.Màn_Hình_Chính.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.Properties.Resources.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.QHangHoa.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.QuanLyLoaiHang.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.XemHoaDon.resources
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.csproj.GenerateResource.cache
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.csproj.CoreCompileInputs.cache
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.exe
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.pdb
+D:\HỌC ĐẠI HỌC\Năm 3 kỳ 1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.exe.config
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\bin\Debug\QuanLyDonDatHangOnline.exe.config
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\bin\Debug\QuanLyDonDatHangOnline.exe
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\bin\Debug\QuanLyDonDatHangOnline.pdb
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.exe.config
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.formChiTietHoaDon.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.FormDangNhap.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.FormKho.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.fQHoaDon.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.fQLNhanVien.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.Màn_Hình_Chính.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.Properties.Resources.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.QHangHoa.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.QuanLyLoaiHang.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.XemHoaDon.resources
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.csproj.GenerateResource.cache
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.exe
+D:\UNIVERSITY\Nam3_Ky1\đồ án tin học\Quản Lý Cửa Hàng\obj\Debug\QuanLyDonDatHangOnline.pdb
